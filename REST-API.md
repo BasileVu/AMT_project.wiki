@@ -22,6 +22,17 @@ GET /api/users/{username}
 Returns the info of the user.
 ```
 
+### Update info of a given user
+Only the fields specified in the Json are updated. In the following example, it will be the password and quote.
+```
+POST /api/users/{username}
+{
+    "password": password,
+    "quote": quote
+}
+.
+```
+
 ### Delete a given user
 ```
 DELETE /api/users/{username}
