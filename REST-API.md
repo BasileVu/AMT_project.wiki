@@ -31,7 +31,6 @@ content-type: application/json
     "password": password,
     "quote": quote
 }
-.
 ```
 
 ### Delete a given user
