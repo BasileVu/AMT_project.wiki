@@ -26,6 +26,7 @@ Returns the info of the user.
 Only the fields specified in the Json are updated. In the following example, it will be the password and quote.
 ```
 POST /api/users/{username}
+content-type: application/json
 {
     "password": password,
     "quote": quote
