@@ -1,3 +1,5 @@
+This is the REST API used by an admin to alter the users.
+
 ### Creating a new user
 ```
 POST /api/users/
@@ -25,7 +27,7 @@ Returns the info of the user.
 ### Update info of a given user
 Only the fields specified in the Json are updated. In the following example, it will be the password and quote.
 ```
-POST /api/users/{username}
+PATCH /api/users/{username}
 content-type: application/json
 {
     "password": password,
