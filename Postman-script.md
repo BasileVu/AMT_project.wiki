@@ -1,5 +1,6 @@
 ## Importing collection
 You can test our API by importing our collection by clicking on the button below.
+
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/f4be2b73cad0b9e7a52e)
 
 ## Setup
