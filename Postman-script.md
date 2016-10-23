@@ -1,7 +1,7 @@
 ## Importing collection
 You can test our API by importing our collection by clicking on the button below.
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/f4be2b73cad0b9e7a52e)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/fa4b73517a2fc2ab1b85)
 
 ## Setup
 Before running any scripts, click on the gear on the top right part of the screen, select "manage environments" and add an environment containing as key `URL_PREFIX` and as value the server URL. For example, if the app is running at `http://localhost:9090/AMT_project`, you should add this part as value for `URL_PREFIX`. You're ready to go!
