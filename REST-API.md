@@ -1,6 +1,6 @@
 This is the REST API used by an admin to alter the users.
 
-The collection of requests to test the API and its usage can be found on the [postman script page](https://github.com/BenjaminSchubert/AMT_project/wiki/Postman-script)
+The collection of requests to test the API and its usage can be found on the [postman script page](https://github.com/BenjaminSchubert/AMT_project/wiki/Postman-script).
 
 ### Creating a new user
 ```
